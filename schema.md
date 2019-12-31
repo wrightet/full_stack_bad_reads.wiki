@@ -2,6 +2,7 @@
 | Users      | data type         | constraints  |
 | ------------- |:-------------:| -----:|
 | `username`     | string        | null: false |
+|`email`         | string        | optional: true |
 | `password_digest`| string     |   null: false |
 | `session_token` | string      |    null:false|
 | `id`             | integer | null: false, primary key|
