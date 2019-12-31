@@ -13,8 +13,9 @@
 |`title`          | string   | null: false |
 |`author`         | string  | null:  false|
 | `genre`         | string   | optional |
-|`id` .           | integer . | null: false, primary_key|
-#Books
+|`id`            | integer  | null: false, primary_key|
+
+# Books
 
 |book| data type| constraints|
 |----|:--------:|------------:|
@@ -25,4 +26,4 @@
 |`want_to_read` | boolean| false|
 |`recommended` | boolean | true|
 |`recommendation_id`| integer| null: false, foreign_key|
-|`id` .          | integer | null: false, primary_key|
+|`id`           | integer | null: false, primary_key|
