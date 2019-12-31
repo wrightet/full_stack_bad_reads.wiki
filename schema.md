@@ -21,6 +21,7 @@
 |----|:--------:|------------:|
 |`title`| string | null: false|
 |`author`|string| null: false|
+|`category`| string| null: false|
 |`read`| boolean| false|
 |`currently_reading` | boolean| false|
 |`want_to_read` | boolean| false|
