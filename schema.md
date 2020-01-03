@@ -1,5 +1,5 @@
 # Users
-| Users      | data type         | constraints  |
+| Users      | Data Type         | Constraints  |
 | ------------- |:-------------:| -----:|
 | `username`     | string        | null: false |
 |`email`         | string        | optional: true |
@@ -9,7 +9,7 @@
 
 # Books
 
-|book| data type| constraints|
+|Book| Data Type| Constraints|
 |----|:--------:|------------:|
 |`title`| string | null: false|
 |`author`|string| null: false|
@@ -21,7 +21,7 @@
 |`id`           | integer | null: false, primary_key|
 
 # Book Shelves
-|book shelf| data type| constraints|
+|Book Shelf| Data Type| Constraints|
 |----------|:---------:|-----------:|
 |`user_id`| integer .  | null: false, foreign_key|
 |`id`     | integer     | null: false, primary_key|
@@ -33,3 +33,4 @@
 |`user_id`| integer | null:false, foreign_key|
 |`id`| integer      | null:false, primary_key|
 |`rating`|integer . | optional: true, inclusion: 1..5|
+|`body` . | text .  | optional: true|
