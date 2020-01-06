@@ -5,6 +5,6 @@ Users
 * Post /api/users
 
 Session
-Post /api/session
-Delete /api/session
+* Post /api/session
+* Delete /api/session
 
