@@ -9,15 +9,17 @@ Session
 * Delete /api/session -sign out
 
 Books
-* Get /api/book/show -displays a book
+* Get /api/book/id -displays a book
 
 Shelves
-* Get /api/shelf/index -shows all shelves
-* Post /api/shelf/new -makes a new shelf form
-* Patch /api/shelf/edit -allows user to edit shelf
+* Get /api/shelves/index -shows all shelves
+* Post /api/shelves -makes a new shelf form
+* Patch /api/shelves -allows user to edit shelf
+* Delete /api/shelves/id
 
 Reviews
 * Get /api/reviews/index -shows all books to review
-* Post /api/reviews/new -make a new review
-* Get /api/reviews/:id -show a review
-* Patch /api/reviews/:id/edit -edit a review
+* Post /api/reviews -make a new review
+* Get /api/reviews/id -show a review
+* Patch /api/reviews/id -edit a review
+* Delete /api/reviews/id -delete a review
