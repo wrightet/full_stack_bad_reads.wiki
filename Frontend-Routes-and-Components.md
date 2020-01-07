@@ -9,25 +9,25 @@ Frontend Routes and Components
 ---------- Between Navigation Bar and Footer ---------------
 
 * /
-   * home
+   * Home
 * /login
-   *login
+   * Login
 * /signup
-  *session form
+  * Session Form
 * /users/userid
-  * profile component
+  * Profile Component
 * /book/bookid
-  * book show
+  * Book Show
 * /review/new
-  *review form
+  * Review Form
 * /reviews/reviewid/edit
-  * review form
+  * Review Form
 * /shelf
-  * shelf index
+  * Shelf Index
 * /shelf/new
-  * new shelf form
+  * New Shelf Form
 * /shelf/shelfid/edit
-  * edit shelf
+  * Edit Shelf
 
 
    
