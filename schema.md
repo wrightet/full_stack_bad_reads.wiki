@@ -3,9 +3,9 @@
 | ------------- |:-------------:| -----:|
 | `username`     | string        | null: false, index |
 |`email`         | string        | null: true |
-| `passwordDigest`| string     |   null: false |
-| `sessionToken` | string      |    null:false|
-| `id`             | integer | null: false, primary key|
+| `password_digest`| string     |   null: false |
+| `session_token` | string      |    null:false|
+| `id`             | integer | null: false, primary key, index|
 
 # Books
 
@@ -15,22 +15,23 @@
 |`author`|string| null: false|
 |`category`| string| null: false|
 |`read`| boolean| false|
-|`currentlyReading` | boolean| false|
-|`wantToRead` | boolean| false|
+|`currently_reading` | boolean| false|
+|`want_to_read` | boolean| false|
 |`id`           | integer | null: false, primary_key , index|
 
 # Book Shelves
 |Book Shelf| Data Type| Constraints|
 |----------|:---------:|-----------:|
-|`userId`| integer .  | null: false, foreign_key|
+|`user_id`| integer   | null: false, foreign_key, index|
+|`name` | `string` | null: false,
 |`id`     | integer     | null: false, primary_key, index|
-|`bookId`| integer .   | null: false, foreign_key|
+|`book_id`| integer    | null: false, foreign_key, index|
 
 # Reviews
 |Review| Data Type | Constraints|
 |------|:----------:| ----------:|
-|`userId`| integer | null:false, foreign_key|
-|`bookId`| integer | null: false, foreign_key|
+|`user_id`| integer | null:false, foreign_key, index|
+|`book_id`| integer | null: false, foreign_key, index|
 |`id`| integer      | null:false, primary_key, index|
-|`rating`|integer . | optional: true, inclusion: 1..5|
-|`body` . | text .  | optional: true|
+|`rating`|integer  | optional: true, inclusion: 1..5|
+|`body`  | text  | optional: true|
