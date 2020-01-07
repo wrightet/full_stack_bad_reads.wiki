@@ -1,10 +1,11 @@
 # Users
 | Users      | Data Type         | Constraints  |
 | ------------- |:-------------:| -----:|
-| `username`     | string        | null: false, index |
-|`email`         | string        | null: true |
+| `first_name`     | string        | null: false |
+| `last_name`     | string        | null: false |
+|`email`         | string        | null: true, index |
 | `password_digest`| string     |   null: false |
-| `session_token` | string      |    null:false|
+| `session_token` | string      |    null:false, index|
 | `id`             | integer | null: false, primary key, index|
 
 # Books
