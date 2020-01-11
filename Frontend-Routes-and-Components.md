@@ -10,9 +10,7 @@ Frontend Routes and Components
 
 * /
    * Home
-* /login
    * Login
-* /signup
   * Session Form
 * /users/userid
   * Profile Component
