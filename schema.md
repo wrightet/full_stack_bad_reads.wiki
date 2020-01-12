@@ -28,6 +28,13 @@
 |`id`     | integer     | null: false, primary_key, index|
 |`book_id`| integer    | null: false, foreign_key, index|
 
+# Library
+|Library| Data Type|Constraints|
+|--------|:-------:| ---------:|
+|`book_id`|integer|null: false|
+|`shelf_id`|integer|null: false|
+
+
 # Reviews
 |Review| Data Type | Constraints|
 |------|:----------:| ----------:|
