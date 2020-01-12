@@ -10,6 +10,9 @@ Session
 
 Books
 * Get /api/book/id -displays a book
+* Get /api/books -displays all books
+* Post /api/books -creates a book 
+*
 
 Shelves
 * Get /api/shelves/index -shows all shelves
