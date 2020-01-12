@@ -31,8 +31,9 @@
 # Library
 |Library| Data Type|Constraints|
 |--------|:-------:| ---------:|
-|`book_id`|integer|null: false|
-|`shelf_id`|integer|null: false|
+|`book_id`|integer|null: false, foreign_key, index|
+|`shelf_id`|integer|null: false, foreign_key, index|
+|`id`| integer| null: false, primary_key, index|
 
 
 # Reviews
